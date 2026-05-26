@@ -1,0 +1,94 @@
+.day-container {
+    margin: 1rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 100%;
+    padding: 1rem;
+}
+
+/* 🔥 ОСНОВНАЯ СТРОКА = GRID (СТАБИЛЬНО) */
+.day-row {
+    display: grid;
+    grid-template-columns: 70px 80px 1fr 120px;
+    align-items: center;
+
+    padding: 0.85rem 1.2rem; /* больше воздуха */
+    background: rgba(255,255,255, 0.05);
+    border-radius: 8px;
+
+    color: #f1f1f1;
+    font-size: 0.95rem;
+
+    column-gap: 1rem;
+}
+
+/* день */
+.day-label {
+    justify-self: start;
+}
+
+/* дождь */
+.day-rain {
+    justify-self: center;
+    white-space: nowrap;
+}
+
+/* 🔥 ПОГОДНЫЙ БЛОК */
+.day-condition {
+    display: grid;
+    grid-template-columns: 40px 1fr 110px;
+    align-items: center;
+    gap: 0.5rem;
+
+    min-width: 0;
+}
+
+/* иконка */
+.day-icon {
+    width: 30px;
+    height: 30px;
+}
+
+/* текст */
+.day-text {
+    font-size: 0.85rem;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* 🔥 температура — НЕ ПРИЛИПАЕТ */
+.day-temp {
+    text-align: right;
+    white-space: nowrap;
+    padding-left: 0.5rem; /* ВАЖНО: отступ от края */
+    font-variant-numeric: tabular-nums;
+}
+
+/* лёгкий отступ от правого края всей строки */
+.day-row {
+    padding-right: 1.5rem;
+}
+
+@media (min-width: 751px) and (max-width: 1024px) {
+
+    .day-row {
+        grid-template-columns: 60px 70px 1fr 100px;
+        column-gap: 0.8rem;
+    }
+
+    .day-condition {
+        grid-template-columns: 35px 1fr 90px;
+    }
+
+    .day-icon {
+        width: 26px;
+        height: 26px;
+    }
+
+    .day-text {
+        font-size: 0.8rem;
+    }
+}

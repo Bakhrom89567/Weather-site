@@ -1,0 +1,7 @@
+{
+    "compilerOpions":{
+        "jsx": "react-jsx",
+
+        "checkJs":true
+    }
+}
